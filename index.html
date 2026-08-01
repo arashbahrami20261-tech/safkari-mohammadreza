@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صافکاری محمدرضا | صافکاری، نقاشی و مکانیکی خودروهای ایرانی و خارجی</title>
+<meta name="description" content="صافکاری، نقاشی و مکانیکی خودروهای ایرانی و خارجی زیر نظر محمدرضا بهرامی. رنگ مطابق کد خودرو، تحویل در زمان اعلام‌شده. تماس و واتساپ: ۰۹۱۲۱۹۷۳۱۵۶">
+<meta name="theme-color" content="#171B21">
+<meta property="og:title" content="صافکاری محمدرضا — صافکاری، نقاشی و مکانیکی خودرو">
+<meta property="og:description" content="تعمیر بدنه، رنگ و مکانیک خودروهای ایرانی و خارجی — محمدرضا بهرامی">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --booth:#EDF0F2;
+  --paper:#FFFFFF;
+  --steel-900:#171B21;
+  --steel-800:#1F252D;
+  --steel-700:#2A313A;
+  --ink:#171B21;
+  --muted:#69737E;
+  --line:#D7DDE2;
+  --accent:#2E5AAC;
+  --accent-ink:#FFFFFF;
+  --tint:color-mix(in srgb, var(--accent) 10%, #fff);
+  --tint-2:color-mix(in srgb, var(--accent) 18%, #fff);
+  --wrap:1180px;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--booth);
+  color:var(--ink);
+  font-family:"Vazirmatn",system-ui,sans-serif;
+  font-weight:400;
+  font-size:16.5px;
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:"Lalezar",serif;font-weight:400;line-height:1.35;margin:0;letter-spacing:0}
+p{margin:0}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(var(--wrap),92vw);margin-inline:auto}
+.mono{font-family:"IBM Plex Mono",monospace;letter-spacing:.02em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* ---------- header ---------- */
+.top{
+  position:sticky;top:0;z-index:60;
+  background:rgba(23,27,33,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.09);
+  color:#fff;
+}
+.top .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
+.brand .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:var(--accent);
+  display:grid;place-items:center;
+  transition:background .45s ease;
+}
+.brand .mark svg{width:19px;height:19px;stroke:#fff}
+.brand b{font-family:"Lalezar",serif;font-size:19px;font-weight:400;letter-spacing:.2px}
+.brand span{display:block;font-size:11px;color:#98A3AF;line-height:1;margin-top:2px}
+.nav{display:flex;gap:24px;margin-inline-start:auto;font-size:14.5px;color:#C3CBD4}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover{color:#fff;border-color:var(--accent)}
+.call-top{
+  display:flex;align-items:center;gap:8px;
+  background:var(--accent);color:var(--accent-ink);
+  text-decoration:none;padding:9px 15px;border-radius:10px;
+  font-size:14px;font-weight:500;flex-shrink:0;
+  transition:background .45s ease,transform .15s ease;
+}
+.call-top:hover{transform:translateY(-1px)}
+.call-top .num{font-family:"IBM Plex Mono",monospace;direction:ltr}
+@media(max-width:900px){.nav{display:none}.top .wrap{height:60px}}
+@media(max-width:420px){.call-top .num{display:none}.brand b{font-size:16px}}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:var(--steel-900);color:#fff;
+  padding:74px 0 86px;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(120% 90% at 78% -10%, rgba(255,255,255,.13), transparent 60%),
+    repeating-linear-gradient(105deg, rgba(255,255,255,.022) 0 2px, transparent 2px 7px);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:12.5px;letter-spacing:.14em;color:#9FAAB6;
+  border:1px solid rgba(255,255,255,.16);border-radius:100px;
+  padding:6px 14px;margin-bottom:22px;
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);transition:background .45s ease;font-style:normal}
+.hero h1{font-size:clamp(38px,5.6vw,64px);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--accent);transition:color .45s ease}
+.hero .lead{color:#B7C0CA;font-size:17px;margin-top:18px;max-width:44ch;font-weight:300}
+.owner{
+  margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;align-items:center;gap:12px;font-size:14.5px;color:#D5DCE3;
+}
+.owner .ini{
+  width:42px;height:42px;border-radius:50%;flex-shrink:0;
+  border:1px solid rgba(255,255,255,.22);
+  display:grid;place-items:center;font-family:"Lalezar",serif;font-size:17px;color:#fff;
+}
+.owner small{display:block;color:#8D98A4;font-size:12.5px;line-height:1.4}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  text-decoration:none;border:0;cursor:pointer;
+  padding:14px 22px;border-radius:12px;
+  font-family:"Vazirmatn",sans-serif;font-size:15px;font-weight:500;
+  transition:transform .15s ease,background .45s ease,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-p{background:var(--accent);color:var(--accent-ink);box-shadow:0 10px 24px -12px rgba(0,0,0,.7)}
+.btn-w{background:#25D366;color:#0A2E17}
+.btn-g{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn-g:hover{background:rgba(255,255,255,.07)}
+
+/* paint chips */
+.paintbox{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:var(--r);padding:20px}
+.paintbox .ph{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
+.paintbox .ph b{font-family:"Lalezar",serif;font-weight:400;font-size:17px}
+.paintbox .ph span{font-size:12px;color:#8D98A4}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chip{
+  width:44px;height:56px;border-radius:8px;cursor:pointer;
+  border:2px solid transparent;padding:0;
+  box-shadow:inset 0 -14px 18px -12px rgba(0,0,0,.6), inset 0 10px 14px -10px rgba(255,255,255,.45);
+  transition:transform .18s ease,border-color .18s ease;
+}
+.chip:hover{transform:translateY(-3px)}
+.chip[aria-pressed="true"]{border-color:#fff;transform:translateY(-5px)}
+.readout{
+  margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  border-top:1px solid rgba(255,255,255,.12);padding-top:13px;font-size:13.5px;color:#C6CEd6;
+}
+.readout .code{font-family:"IBM Plex Mono",monospace;font-size:12px;color:#8D98A4;direction:ltr}
+.fender{margin-top:6px}
+.fender .body-panel{transition:fill .5s ease}
+@media(max-width:940px){
+  .hero{padding:52px 0 60px}
+  .hero .wrap{grid-template-columns:1fr;gap:34px}
+}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+.shead{max-width:60ch;margin-bottom:40px}
+.kicker{
+  font-size:12.5px;letter-spacing:.16em;color:var(--accent);
+  font-weight:500;margin-bottom:10px;transition:color .45s ease;
+}
+.shead h2{font-size:clamp(27px,3.4vw,38px)}
+.shead p{color:var(--muted);margin-top:12px;font-weight:300}
+
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 24px;transition:border-color .25s,transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -26px rgba(23,27,33,.55);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.card .ic{
+  width:42px;height:42px;border-radius:11px;background:var(--tint);
+  display:grid;place-items:center;margin-bottom:16px;transition:background .45s ease;
+}
+.card .ic svg{width:21px;height:21px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .45s ease}
+.card h3{font-size:19px;margin-bottom:7px}
+.card p{color:var(--muted);font-size:14.7px;font-weight:300}
+
+/* cars */
+.cars{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.cars{grid-template-columns:1fr}}
+.carbox{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
+.carbox h3{font-size:20px;display:flex;align-items:center;gap:10px}
+.carbox h3 b{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;
+  background:var(--tint);color:var(--accent);padding:4px 8px;border-radius:6px;
+  transition:background .45s,color .45s;
+}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{
+  font-size:13.5px;background:var(--booth);border:1px solid var(--line);
+  border-radius:8px;padding:5px 11px;color:#4A545E;
+}
+.carbox .note{margin-top:16px;font-size:13.5px;color:var(--muted);font-weight:300}
+
+/* process */
+.steps{counter-reset:s;display:grid;gap:0}
+.step{
+  display:grid;grid-template-columns:64px 1fr;gap:20px;
+  padding:24px 0;border-bottom:1px solid var(--line);align-items:start;
+}
+.step:last-child{border-bottom:0}
+.step .n{
+  font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--accent);
+  border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));
+  border-radius:9px;padding:8px 0;text-align:center;direction:ltr;
+  transition:color .45s,border-color .45s;
+}
+.step h3{font-size:19px;margin-bottom:5px}
+.step p{color:var(--muted);font-size:14.7px;font-weight:300}
+@media(max-width:520px){.step{grid-template-columns:52px 1fr;gap:14px}}
+
+/* trust band */
+.band{background:var(--steel-900);color:#fff;position:relative;overflow:hidden}
+.band::before{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(105deg, rgba(255,255,255,.02) 0 2px, transparent 2px 7px);
+}
+.band .wrap{position:relative}
+.band .grid{gap:22px}
+.tbox{border-top:2px solid var(--accent);padding-top:20px;transition:border-color .45s ease}
+.tbox h3{font-size:19px;margin-bottom:7px}
+.tbox p{color:#A9B3BD;font-size:14.7px;font-weight:300}
+
+/* whatsapp builder */
+.builder{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:18px;
+}
+@media(max-width:720px){.builder{grid-template-columns:1fr;padding:22px}}
+.field{display:flex;flex-direction:column;gap:7px}
+.field label{font-size:13.5px;color:#4A545E;font-weight:500}
+.field select,.field input,.field textarea{
+  font-family:"Vazirmatn",sans-serif;font-size:15px;color:var(--ink);
+  background:var(--booth);border:1px solid var(--line);border-radius:10px;
+  padding:12px 13px;width:100%;
+}
+.field textarea{resize:vertical;min-height:92px;line-height:1.7}
+.builder .full{grid-column:1/-1}
+.builder .send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.builder .send small{color:var(--muted);font-size:13px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+.ccard{background:var(--steel-900);color:#fff;border-radius:var(--r);padding:34px;position:relative;overflow:hidden}
+.ccard::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 80% at 85% 0%, rgba(255,255,255,.1), transparent 62%)}
+.ccard>*{position:relative}
+.ccard h2{font-size:clamp(25px,3vw,33px)}
+.ccard p{color:#B7C0CA;margin-top:10px;font-weight:300}
+.phone-big{
+  display:inline-block;margin-top:24px;text-decoration:none;
+  font-family:"IBM Plex Mono",monospace;direction:ltr;
+  font-size:clamp(30px,5vw,44px);letter-spacing:.02em;color:#fff;
+  border-bottom:3px solid var(--accent);padding-bottom:5px;transition:border-color .45s ease;
+}
+.hours{margin-top:26px;border-top:1px solid rgba(255,255,255,.13);padding-top:18px;font-size:14.5px;color:#C1C9D2}
+.hours div{display:flex;justify-content:space-between;gap:14px;padding:5px 0}
+.hours span{color:#8D98A4}
+.side{display:grid;gap:18px;align-content:start}
+.sbox{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.sbox h3{font-size:18px;margin-bottom:8px}
+.sbox p{color:var(--muted);font-size:14.5px;font-weight:300}
+
+footer{background:var(--steel-800);color:#98A3AF;padding:30px 0;font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+footer a{color:#D5DCE3;text-decoration:none}
+
+/* floating whatsapp */
+.float{
+  position:fixed;inset-inline-start:18px;bottom:18px;z-index:70;
+  width:56px;height:56px;border-radius:50%;background:#25D366;
+  display:grid;place-items:center;box-shadow:0 12px 26px -10px rgba(0,0,0,.5);
+  text-decoration:none;transition:transform .2s;
+}
+.float:hover{transform:scale(1.06)}
+.float svg{width:28px;height:28px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark" id="markBox">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16h16M6 16l1.8-5.2A3 3 0 0 1 10.6 9h2.8a3 3 0 0 1 2.8 1.8L18 16"/><circle cx="7.5" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/></svg>
+      </span>
+      <span>
+        <b>صافکاری محمدرضا</b>
+        <span>صافکاری · نقاشی · مکانیک</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#services">خدمات</a>
+      <a href="#cars">خودروها</a>
+      <a href="#process">روند کار</a>
+      <a href="#quote">درخواست قیمت</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a class="call-top" href="tel:+989121973156">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="num">۰۹۱۲۱۹۷۳۱۵۶</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><i></i> صافکاری · نقاشی · مکانیک</span>
+      <h1>بدنه‌ی خودروتان<br>دوباره <em>کارخانه‌ای</em> می‌شود.</h1>
+      <p class="lead">تعمیر بدنه، رنگ‌آمیزی و مکانیک خودروهای ایرانی و خارجی؛ با رنگ منطبق بر کد خودرو و تحویل در زمانی که به شما اعلام می‌شود.</p>
+
+      <div class="owner">
+        <span class="ini">م ب</span>
+        <span>
+          محمدرضا بهرامی
+          <small>مسئول کارگاه — پاسخگوی تماس و واتساپ</small>
+        </span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-p" href="tel:+989121973156">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          تماس بگیرید
+        </a>
+        <a class="btn btn-w" href="https://wa.me/989121973156" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2 0-.2 0-.3-.1-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.4c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.2.7 3 .6.5 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg>
+          پیام در واتساپ
+        </a>
+        <a class="btn btn-g" href="#quote">درخواست برآورد هزینه</a>
+      </div>
+    </div>
+
+    <!-- signature: paint chips repaint the panel and the whole page -->
+    <div class="paintbox">
+      <div class="ph">
+        <b>کارت رنگ کارگاه</b>
+        <span>یک رنگ را انتخاب کنید</span>
+      </div>
+
+      <svg class="fender" viewBox="0 0 420 262" role="img" aria-label="نمای قطعه بدنه خودرو با رنگ انتخابی">
+        <!-- ground -->
+        <line x1="8" y1="243" x2="412" y2="243" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+        <!-- wheel -->
+        <circle cx="244" cy="188" r="54" fill="#0E1116"/>
+        <circle cx="244" cy="188" r="30" fill="#2A313A"/>
+        <circle cx="244" cy="188" r="9" fill="#454F5A"/>
+        <!-- body panel -->
+        <path class="body-panel" id="panel"
+              d="M28,58 C110,26 262,22 372,56 L394,120 L394,184 L300,184 A56,56 0 0 0 188,184 L28,184 Z"
+              fill="#3A424C"/>
+        <!-- gloss sweep -->
+        <path d="M40,72 C130,44 258,40 360,70 L366,88 C258,58 132,62 44,90 Z" fill="rgba(255,255,255,.30)"/>
+        <!-- door shut line -->
+        <path d="M118,36 L112,184" stroke="rgba(0,0,0,.30)" stroke-width="3"/>
+        <!-- handle -->
+        <rect x="52" y="104" width="40" height="9" rx="4.5" fill="rgba(0,0,0,.35)"/>
+        <!-- arch lip -->
+        <path d="M300,184 A56,56 0 0 0 188,184" fill="none" stroke="rgba(0,0,0,.3)" stroke-width="4"/>
+      </svg>
+
+      <div class="chips" id="chips" role="group" aria-label="انتخاب رنگ"></div>
+
+      <div class="readout">
+        <span id="colorName">رنگ انتخاب نشده</span>
+        <span class="code" id="colorCode">— — —</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="kicker">خدمات کارگاه</div>
+      <h2>از یک خط انداختن کوچک تا بازسازی کامل بدنه</h2>
+      <p>هر خودرو اول بازدید می‌شود، بعد برآورد می‌گیرد. کاری که لازم نباشد به شما پیشنهاد نمی‌دهیم.</p>
+    </div>
+
+    <div class="grid g3">
+      <article class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 17c4-6 14-6 18 0"/><path d="M7 12l2-3 3 2 3-3 2 2"/><circle cx="6" cy="19" r="1.4"/><circle cx="18" cy="19" r="1.4"/></svg></span>
+        <h3>صافکاری بدنه</h3>
+        <p>برطرف کردن فرورفتگی، تورفتگی و ضربه‌های تصادف روی گلگیر، درب، کاپوت و سقف؛ با برگرداندن فرم اصلی قطعه.</p>
+      </article>
+
+      <article class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h5v4H9z"/><path d="M14 5h4l2 2v3h-6"/><path d="M9 7v3H6l-1 11h8l-1-11H9z"/></svg></span>
+        <h3>نقاشی و رنگ‌آمیزی</h3>
+        <p>رنگ کامل یا موضعی با رنگ منطبق بر کد کارخانه‌ی خودرو، تا اختلاف رنگ بین قطعه‌ی رنگ‌شده و بقیه‌ی بدنه دیده نشود.</p>
+      </article>
+
+      <article class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M14.5 3.5a4.5 4.5 0 0 0-5.6 5.6L3 15v4h4l5.9-5.9a4.5 4.5 0 0 0 5.6-5.6l-2.8 2.8-2.3-.6-.6-2.3z"/></svg></span>
+        <h3>مکانیکی عمومی</h3>
+        <p>سرویس دوره‌ای، جلوبندی، سیستم ترمز، تعویض روغن و رفع ایرادهای موتوری خودروهای ایرانی و خارجی.</p>
+      </article>
+
+      <article class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4v6c0 4.5-3.3 7.6-8 8.5C7.3 20.6 4 17.5 4 13z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>ترمیم خش و رنگ موضعی</h3>
+        <p>برای خط‌های سطحی و ساییدگی‌های جزئی؛ بدون رنگ کردن کل قطعه، با هزینه و زمان کمتر.</p>
+      </article>
+
+      <article class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M5 8l2 2M19 8l-2 2"/><path d="M6 13h12l-1 8H7z"/><path d="M10 17h4"/></svg></span>
+        <h3>پولیش و احیای رنگ</h3>
+        <p>برگرداندن براقی رنگ کدر شده، رفع ماتی و ریزخش‌های سطحی، مناسب خودروهایی که رنگشان سالم اما بی‌روح شده.</p>
+      </article>
+
+      <article class="card rv">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 3 14 3-9 2 5h4"/></svg></span>
+        <h3>تعویض و تعمیر قطعات بدنه</h3>
+        <p>جوشکاری، تعویض قطعات آسیب‌دیده و تنظیم فاصله‌ی درب‌ها و کاپوت، تا خودرو به حالت استاندارد خودش برگردد.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARS ============ -->
+<section id="cars" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="kicker">پوشش خودروها</div>
+      <h2>ایرانی و خارجی، هر دو</h2>
+      <p>ابزار و رنگ هر گروه فرق دارد؛ برای هر دو دسته آماده‌ایم.</p>
+    </div>
+
+    <div class="cars">
+      <div class="carbox rv">
+        <h3>خودروهای ایرانی <b>IR</b></h3>
+        <div class="tags">
+          <span>پراید</span><span>تیبا</span><span>ساینا</span><span>کوییک</span>
+          <span>سمند</span><span>دنا</span><span>تارا</span><span>رانا</span>
+          <span>پژو ۲۰۶</span><span>پژو ۴۰۵</span><span>پژو پارس</span><span>شاهین</span>
+        </div>
+        <p class="note">مدل شما در این فهرست نیست؟ تماس بگیرید، احتمالاً انجامش می‌دهیم.</p>
+      </div>
+
+      <div class="carbox rv">
+        <h3>خودروهای خارجی <b>INT</b></h3>
+        <div class="tags">
+          <span>هیوندای</span><span>کیا</span><span>تویوتا</span><span>رنو</span>
+          <span>نیسان</span><span>مزدا</span><span>ب‌ام‌و</span><span>بنز</span>
+          <span>چری</span><span>ام‌وی‌ام</span><span>جک</span><span>لیفان</span>
+        </div>
+        <p class="note">برای خودروهای وارداتی، پیش از شروع کار درباره‌ی تأمین قطعه و زمان تحویل شفاف صحبت می‌کنیم.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="kicker">روند کار</div>
+      <h2>خودرو از پذیرش تا تحویل چه مسیری را طی می‌کند</h2>
+      <p>ترتیب این مراحل ثابت است و هیچ‌کدام حذف نمی‌شود.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step rv"><span class="n">۰۱</span><div><h3>بازدید و تشخیص</h3><p>خودرو از نزدیک دیده می‌شود و مشخص می‌شود کدام قطعه صافکاری می‌خواهد، کدام رنگ و کدام تعویض.</p></div></div>
+      <div class="step rv"><span class="n">۰۲</span><div><h3>برآورد هزینه و زمان</h3><p>قبل از شروع، هزینه و مدت کار به شما اعلام می‌شود. اگر وسط کار چیزی اضافه شد، اول به شما خبر می‌دهیم.</p></div></div>
+      <div class="step rv"><span class="n">۰۳</span><div><h3>صافکاری و آماده‌سازی</h3><p>فرم قطعه برگردانده می‌شود، سطح سنگ‌کاری و بتونه‌کاری می‌شود تا برای رنگ آماده باشد.</p></div></div>
+      <div class="step rv"><span class="n">۰۴</span><div><h3>رنگ و کیلر</h3><p>رنگ بر اساس کد خودرو ساخته و اجرا می‌شود، سپس لایه‌ی کیلر برای دوام و براقی روی آن می‌نشیند.</p></div></div>
+      <div class="step rv"><span class="n">۰۵</span><div><h3>پولیش و تحویل</h3><p>سطح پولیش می‌شود، قطعات بسته و تنظیم می‌شوند و خودرو تمیز تحویل شما داده می‌شود.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAND ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="grid g3">
+      <div class="tbox rv"><h3>رنگ مطابق کد خودرو</h3><p>رنگ بر اساس کد رنگ خود خودرو ساخته می‌شود تا قطعه‌ی تعمیرشده با بقیه‌ی بدنه یکدست باشد.</p></div>
+      <div class="tbox rv"><h3>قیمت پیش از شروع کار</h3><p>هزینه اول اعلام می‌شود، بعد کار شروع می‌شود. صورت‌حساب پایان کار غافلگیرتان نمی‌کند.</p></div>
+      <div class="tbox rv"><h3>تحویل در زمان اعلام‌شده</h3><p>زمان تحویل واقع‌بینانه اعلام می‌شود؛ اگر تغییری پیش بیاید، همان روز به شما اطلاع می‌دهیم.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE BUILDER ============ -->
+<section id="quote">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="kicker">درخواست قیمت</div>
+      <h2>مشخصات را پر کنید، پیام آماده در واتساپ باز می‌شود</h2>
+      <p>لازم نیست چیزی تایپ کنید؛ متن پیام خودش ساخته می‌شود و شما فقط ارسال را می‌زنید.</p>
+    </div>
+
+    <div class="builder rv">
+      <div class="field">
+        <label for="fCar">خودرو</label>
+        <input id="fCar" type="text" placeholder="مثلاً پژو ۲۰۶ مدل ۹۸" autocomplete="off">
+      </div>
+
+      <div class="field">
+        <label for="fService">خدمت مورد نیاز</label>
+        <select id="fService">
+          <option>صافکاری بدنه</option>
+          <option>نقاشی و رنگ‌آمیزی</option>
+          <option>صافکاری و نقاشی هر دو</option>
+          <option>ترمیم خش و رنگ موضعی</option>
+          <option>پولیش و احیای رنگ</option>
+          <option>مکانیکی و سرویس دوره‌ای</option>
+          <option>تعویض قطعه بدنه</option>
+          <option>هنوز مطمئن نیستم</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="fPart">کدام قسمت خودرو</label>
+        <select id="fPart">
+          <option>گلگیر</option>
+          <option>درب</option>
+          <option>کاپوت</option>
+          <option>صندوق</option>
+          <option>سپر</option>
+          <option>سقف</option>
+          <option>چند قسمت</option>
+          <option>مربوط نیست</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="fName">نام شما</label>
+        <input id="fName" type="text" placeholder="نام و نام خانوادگی" autocomplete="name">
+      </div>
+
+      <div class="field full">
+        <label for="fNote">توضیح کوتاه (اختیاری)</label>
+        <textarea id="fNote" placeholder="مثلاً گلگیر جلو سمت راست ضربه خورده و رنگش رفته."></textarea>
+      </div>
+
+      <div class="send">
+        <button class="btn btn-w" id="waSend" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2 0-.2 0-.3-.1-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.4c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.2.7 3 .6.5 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg>
+          ارسال در واتساپ
+        </button>
+        <a class="btn btn-p" href="tel:+989121973156">ترجیح می‌دهم تماس بگیرم</a>
+        <small>پیام به شماره ۰۹۱۲۱۹۷۳۱۵۶ ارسال می‌شود.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div class="ccard rv">
+        <h2>برای تعمیر، همین شماره را بگیرید</h2>
+        <p>محمدرضا بهرامی شخصاً پاسخ می‌دهد. اگر تماس در دسترس نبود، در واتساپ پیام بگذارید؛ عکس خودرو را هم می‌توانید بفرستید.</p>
+        <a class="phone-big" href="tel:+989121973156">0912 197 3156</a>
+        <div class="hours">
+          <div><span>شنبه تا چهارشنبه</span><b>۸:۳۰ تا ۱۹:۰۰</b></div>
+          <div><span>پنجشنبه</span><b>۸:۳۰ تا ۱۴:۰۰</b></div>
+          <div><span>جمعه</span><b>تعطیل</b></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-w" href="https://wa.me/989121973156" target="_blank" rel="noopener">پیام در واتساپ</a>
+          <a class="btn btn-g" href="tel:+989121973156">تماس تلفنی</a>
+        </div>
+      </div>
+
+      <div class="side">
+        <div class="sbox rv">
+          <h3>عکس بفرستید، تخمین بگیرید</h3>
+          <p>از قسمت آسیب‌دیده دو سه عکس در نور روز بگیرید و در واتساپ بفرستید. اغلب همان‌جا می‌شود تخمین اولیه داد.</p>
+        </div>
+        <div class="sbox rv">
+          <h3>پیش از مراجعه هماهنگ کنید</h3>
+          <p>یک تماس کوتاه قبل از آوردن خودرو، هم نوبت شما را مشخص می‌کند و هم معطل نمی‌شوید.</p>
+        </div>
+        <div class="sbox rv">
+          <h3>آدرس کارگاه</h3>
+          <p>برای دریافت آدرس و مسیر دقیق، تماس بگیرید یا در واتساپ بپرسید؛ لوکیشن برایتان ارسال می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>صافکاری محمدرضا — صافکاری، نقاشی و مکانیکی خودرو</span>
+    <span>تماس و واتساپ: <a href="tel:+989121973156">۰۹۱۲۱۹۷۳۱۵۶</a></span>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/989121973156" target="_blank" rel="noopener" aria-label="ارسال پیام در واتساپ">
+  <svg viewBox="0 0 24 24" fill="#0A2E17"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2 0-.2 0-.3-.1-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.4c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.2.7 3 .6.5 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- paint chips: repaint the panel and the page accent ---- */
+  var COLORS = [
+    {name:"آبی کبود متالیک", hex:"#2E5AAC"},
+    {name:"قرمز آلبالویی",   hex:"#A31621"},
+    {name:"مشکی متالیک",     hex:"#2B3038"},
+    {name:"سبز یشمی",        hex:"#1F6F5C"},
+    {name:"بژ کویری",        hex:"#8A6A3B"},
+    {name:"بادمجانی",        hex:"#5B2A4E"}
+  ];
+
+  var chipsBox = document.getElementById("chips");
+  var panel    = document.getElementById("panel");
+  var nameOut  = document.getElementById("colorName");
+  var codeOut  = document.getElementById("colorCode");
+  var root     = document.documentElement;
+
+  COLORS.forEach(function(c, i){
+    var b = document.createElement("button");
+    b.className = "chip";
+    b.type = "button";
+    b.style.background = c.hex;
+    b.setAttribute("aria-pressed","false");
+    b.setAttribute("aria-label", c.name);
+    b.title = c.name;
+    b.addEventListener("click", function(){
+      root.style.setProperty("--accent", c.hex);
+      panel.setAttribute("fill", c.hex);
+      nameOut.textContent = c.name;
+      codeOut.textContent = "NO. " + String(i+1).padStart(2,"0");
+      Array.prototype.forEach.call(chipsBox.children, function(el){
+        el.setAttribute("aria-pressed", el === b ? "true" : "false");
+      });
+    });
+    chipsBox.appendChild(b);
+  });
+  chipsBox.children[0].click();
+
+  /* ---- whatsapp message builder ---- */
+  var PHONE = "989121973156";
+  document.getElementById("waSend").addEventListener("click", function(){
+    var car  = document.getElementById("fCar").value.trim();
+    var srv  = document.getElementById("fService").value;
+    var part = document.getElementById("fPart").value;
+    var nm   = document.getElementById("fName").value.trim();
+    var note = document.getElementById("fNote").value.trim();
+
+    var lines = ["سلام آقای بهرامی، برای برآورد هزینه پیام می‌دهم."];
+    if (nm)   lines.push("نام: " + nm);
+    if (car)  lines.push("خودرو: " + car);
+    lines.push("خدمت: " + srv);
+    lines.push("قسمت: " + part);
+    if (note) lines.push("توضیح: " + note);
+    lines.push("ممنون می‌شوم راهنمایی کنید.");
+
+    window.open("https://wa.me/" + PHONE + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+  });
+
+  /* ---- scroll reveal ---- */
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -40px"});
+    document.querySelectorAll(".rv").forEach(function(el, i){
+      el.style.transitionDelay = (i % 3) * 70 + "ms";
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll(".rv").forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
